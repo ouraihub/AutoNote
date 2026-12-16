@@ -42,7 +42,7 @@
     "@tauri-apps/api": "2.12.4"
   },
   "devDependencies": {
-    "@ouraihub/desktop-kit": "github:ouraihub/desktop-kit#83889a82abbbf99c6e1fc3cc46ef4942ac37dc5f",
+    "@ouraihub/desktop-kit": "github:ouraihub/desktop-kit#d8804fcbcab077042f134e8426ca103b463110a3",
     "@sveltejs/adapter-static": "3.0.10",
     "@sveltejs/kit": "2.70.3",
     "@sveltejs/vite-plugin-svelte": "7.3.0",

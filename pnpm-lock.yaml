@@ -213,8 +213,8 @@ importers:
         version: 2.12.4
     devDependencies:
       '@ouraihub/desktop-kit':
-        specifier: github:ouraihub/desktop-kit#83889a82abbbf99c6e1fc3cc46ef4942ac37dc5f
-        version: https://codeload.github.com/ouraihub/desktop-kit/tar.gz/83889a82abbbf99c6e1fc3cc46ef4942ac37dc5f
+        specifier: github:ouraihub/desktop-kit#d8804fcbcab077042f134e8426ca103b463110a3
+        version: https://codeload.github.com/ouraihub/desktop-kit/tar.gz/d8804fcbcab077042f134e8426ca103b463110a3
       '@sveltejs/adapter-static':
         specifier: 3.0.10
         version: 3.0.10(@sveltejs/kit@2.70.3(@sveltejs/vite-plugin-svelte@7.3.0(svelte@5.57.1(@typescript-eslint/types@8.71.0))(vite@8.3.0(@types/node@24.13.3)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.0)))(svelte@5.57.1(@typescript-eslint/types@8.71.0))(typescript@5.9.3)(vite@8.3.0(@types/node@24.13.3)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.0)))
@@ -1326,8 +1326,8 @@ packages:
     peerDependencies:
       svelte: ^5.57.1
 
-  '@ouraihub/desktop-kit@https://codeload.github.com/ouraihub/desktop-kit/tar.gz/83889a82abbbf99c6e1fc3cc46ef4942ac37dc5f':
-    resolution: {gitHosted: true, integrity: sha512-5OXJo5wmOt2iRN5OGGqCZpmpzZ64OiNCC2ZienCADYSXgtpWfopmQP1EZ6nfDBP9VnnrPrnNV+x4QOHu7kquGA==, tarball: https://codeload.github.com/ouraihub/desktop-kit/tar.gz/83889a82abbbf99c6e1fc3cc46ef4942ac37dc5f}
+  '@ouraihub/desktop-kit@https://codeload.github.com/ouraihub/desktop-kit/tar.gz/d8804fcbcab077042f134e8426ca103b463110a3':
+    resolution: {gitHosted: true, integrity: sha512-QWQt7BcJSu+zE3apn5+GYzJ98MQwUFfa6wIlt9WW4o8qqxnj9SEIzMK686ETCEcGJNubsg5E8P+n6mb3FL080A==, tarball: https://codeload.github.com/ouraihub/desktop-kit/tar.gz/d8804fcbcab077042f134e8426ca103b463110a3}
     version: 0.2.0
     engines: {node: '>=22.18'}
     hasBin: true
@@ -5051,7 +5051,7 @@ snapshots:
       - tailwind-merge
       - tailwindcss
 
-  '@ouraihub/desktop-kit@https://codeload.github.com/ouraihub/desktop-kit/tar.gz/83889a82abbbf99c6e1fc3cc46ef4942ac37dc5f': {}
+  '@ouraihub/desktop-kit@https://codeload.github.com/ouraihub/desktop-kit/tar.gz/d8804fcbcab077042f134e8426ca103b463110a3': {}
 
   '@ouraihub/release-kit@https://codeload.github.com/ouraihub/release-kit/tar.gz/3cc6389f14234e3ca03a42fbdec9f6e612688e7a': {}
 

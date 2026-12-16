@@ -9,6 +9,8 @@
 | `test:rust` `clippy` `fmt:rust` | `desktop-kit cargo …` |
 | `clean` | `desktop-kit clean`；加 `--deep` 连同全部 `node_modules` 一起删。始终保留所有 `data/`（笔记库）和 `web/.wrangler` |
 
+本地打包可运行 `pnpm run build:app --clean-after`。候选包校验成功后，脚本删除本次打包的 Cargo 中间产物，并记录释放的磁盘空间。
+
 Windows 首次使用，在仓库根运行 `node_modules\@ouraihub\desktop-kit\msvc\setup-msvc.bat` 下载便携 MSVC。
 
 这里只剩 AutoNote 自己的检查：
